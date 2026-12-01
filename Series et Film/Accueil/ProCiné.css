@@ -1,0 +1,105 @@
+html
+{
+overflow-y: scroll;
+}
+body
+{
+background-image: url("../Logo PNG/fond_site.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+#page
+{
+min-height: 100vh;
+}
+html>body #page
+{
+height: auto;
+}
+header
+{
+margin: 0em 3% 1% 0.05%;
+padding: 0em 0 0.05em 0;
+font-size: 200%;
+border-radius: 25px;
+}
+h2
+{
+font-family: "Cinzel", Arial, Helvetica, sans-serif;
+text-align: left;
+color: #ffffff;
+font-size: 400%;
+margin-left: 50px;
+}
+h1
+{
+font-family: "Cinzel", Arial, Helvetica, sans-serif;
+text-align: left;
+color: #FF8A00;
+font-size: 600%;
+margin-top: -60px;
+margin-left: 50px;
+}
+bn
+{
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+text-align: center;
+color: #ffffff;
+font-size: 100%;
+position: absolute;
+top: 20px;
+left: 40%;
+}
+a
+{
+color: #ffffff;
+text-decoration: none;
+margin-right: 20px;
+}
+header .logo
+{
+float: left;
+margin-top: -30px;
+margin-bottom: 0px;
+margin-left: 1%;
+display: block;
+}
+.film-accueil
+{
+float: right;
+width: 400px;
+margin: 50px 50px 0 30px;
+color: #ffffff;
+text-align: center;
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+}
+.film-accueil img
+{
+display: block;
+width: 125%;
+margin-left: -12.5%;
+height: auto;
+}
+.film-accueil h3
+{
+font-size: 20px;
+font-weight: normal;
+margin: 10px 0 2px;
+}
+.film-accueil p
+{
+font-size: 16px;
+margin: 0;
+}
+@media (max-width: 900px)
+{
+.film-accueil
+{
+float: none;
+width: 80%;
+max-width: 400px;
+margin: 30px auto;
+}
+}

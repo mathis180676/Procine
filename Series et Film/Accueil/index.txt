@@ -1,0 +1,23 @@
+CyberNews - Votre NOM Votre prénom
+
+Liste des news
+
+Catégorie 01
+
+Titre de la news 1
+Titre de la news 2
+
+Catégorie 02
+
+Titre de la news 3
+Titre de la news 4
+
+Catégorie 03
+
+Titre de la news 3
+Titre de la news 4
+
+Présentation du site
+Ce site a pour objectif de vous présenter les news les plus importantes de ces derniers mois en matière de cybersécurité.
+Les news présentées traitent plus particulièrement de la cybersécurité autour des données personnelles.
+Ce site fera l'objet d'une actualisation mensuel.

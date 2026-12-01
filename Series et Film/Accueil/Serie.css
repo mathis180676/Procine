@@ -1,0 +1,145 @@
+html
+{
+overflow-y: scroll;
+}
+body
+{
+background-image: url("../Logo PNG/fond_site.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+#page
+{
+min-height: 100vh;
+}
+html>body #page
+{
+height: auto;
+}
+header
+{
+margin: 0em 3% 1% 0.05%;
+padding: 0em 0 0.05em 0;
+font-size: 200%;
+border-radius: 25px;
+}
+h1
+{
+font-family: "Cinzel", Arial, Helvetica, sans-serif;
+text-align: left;
+color: #FF8A00;
+font-size: 300%;
+margin-top: 45px;
+margin-left: 50px;
+}
+nav
+{
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+text-align: center;
+color: #ffffff;
+font-size: 100%;
+position: absolute;
+top: 20px;
+left: 40%;
+}
+a
+{
+color: #ffffff;
+text-decoration: none;
+margin-right: 20px;
+}
+header .logo
+{
+float: left;
+margin-top: -30px;
+margin-bottom: 0px;
+margin-left: 1%;
+display: block;
+}
+.genres
+{
+display: flex;
+justify-content: space-around;
+align-items: center;
+margin-top: 15px;
+margin-left: 50px;
+margin-right: 50px;
+}
+.genre
+{
+text-align: center;
+color: #ffffff;
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+font-size: 100%;
+}
+.genre img
+{
+width: 55px;
+height: 55px;
+object-fit: contain;
+}
+.genre p
+{
+margin-top: 5px;
+}
+.genres
+{
+flex-wrap: wrap;
+gap: 25px;
+}
+.genre
+{
+display: block;
+margin-right: 0;
+}
+.catalogue
+{
+display: flex;
+flex-wrap: wrap;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 25px;
+margin: 25px 50px;
+}
+.oeuvre
+{
+width: 150px;
+text-align: center;
+color: #ffffff;
+font-family: "Comic Sans MS", Arial, Helvetica, sans-serif;
+}
+.oeuvre img
+{
+width: 150px;
+height: 225px;
+object-fit: contain;
+object-position: top;
+}
+.oeuvre h3
+{
+font-size: 100%;
+line-height: 1.5;
+font-weight: normal;
+margin: 10px 0 2px;
+}
+.date-sortie
+{
+margin: 0;
+font-size: 90%;
+}
+.titre-categorie
+{
+font-size: 300%;
+margin-top: 45px;
+}
+.categorie-locale
+{
+display: none;
+scroll-margin-top: 100vh;
+}
+.categorie-locale:target
+{
+display: block;
+}
